@@ -1,0 +1,12 @@
+name: CraftWarWarps
+version: '1.0'
+main: me.craftwar.warps.WarpsMenu
+api-version: '1.21'
+softdepend: [Essentials]
+commands:
+  warpsmenu:
+    aliases: [wm]
+    permission: warpsmenu.admin
+permissions:
+  warpsmenu.admin:
+    default: op
